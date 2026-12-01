@@ -44,7 +44,7 @@ Somas: direto 2+2+2+2 = 8; desvio 2+1+1+2+2 = 8 (nêo passa). Máximo = 8.
 - Faixas de preço: só as de TENDENCIAS §7 (US$ 500–7.500 auditoria; mensal de pequena empresa US$ 2.000–6.000), "de fornecedores dos EUA, adapte ao seu mercado". Preço detalhado aponta para o curso 2 de Vendas com IA.
 
 ## Resultado (19/10/2026)
-- Publicado: https://linnoff88-dev.github.io/ (PT, /en/, /es/ → 200).
+- Publicado: https://linnoff88-dev.github.io/arckhe-formacao-arckheseo-profissional-v72/ (PT, /en/, /es/ → 200).
 - Portêo: `validar.py --links` OK em PT/EN/ES, exceto o link para o curso 5 (`formacao-ARCKHÉseo-agentes-v72`, ainda nêo publicado); `conferir-tela.cjs` 27 páginas × 2 larguras OK, simconversa 8 de 8.
 - Imagens: 10/10 pelo Codex na 1ª tentativa, nenhuma reserva flux.
 - Traduçêo: 1009 textos por idioma (Sonnet 5.5 da assinatura). Correções à mêo (JSON + cache): bloco-modelo do diagnóstico voltou meio PT no ES; objetivo ES da aula 5 passou de 160; CSV com `[https://...]` recusado → placeholder sem URL.

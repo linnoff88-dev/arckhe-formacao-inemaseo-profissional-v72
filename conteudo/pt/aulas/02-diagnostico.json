@@ -162,9 +162,9 @@
       "titulo": "Para ir além",
       "links": [
         {"t": "ARCKHÉseo-sistemas: auditor e agente-ready", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-sistemas", "icone": "terminal"},
-        {"t": "Curso 7 · Sistemas: aprofundar nas ferramentas", "href": "https://linnoff88-dev.github.io/ "icone": "camadas"},
+        {"t": "Curso 7 · Sistemas: aprofundar nas ferramentas", "href": "https://linnoff88-dev.github.io/arckhe-formacao-arckheseo-profissional-v72/ "icone": "camadas"},
         {"t": "auditoria.sh do método", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/tools/auditoria.sh", "icone": "terminal"},
-        {"t": "Vendas com IA: a call de descoberta", "href": "https://linnoff88-dev.github.io/ "icone": "chat"},
+        {"t": "Vendas com IA: a call de descoberta", "href": "https://linnoff88-dev.github.io/arckhe-formacao-arckheseo-profissional-v72/ "icone": "chat"},
         {"t": "WebMCP Readiness", "href": "https://webmcp.ARCKHÉ.pro/", "icone": "robo"}
       ]
     }
