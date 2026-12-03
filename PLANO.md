@@ -2,7 +2,7 @@
 
 Curso 6 de 7 da Formaçêo ARCKHÉSEO. Público: freelancer, agência ou consultor (EN: "freelancers, agencies and consultants who want to sell and deliver SEO + AI visibility services honestly"). `lado_card` → curso 7 `formacao-ARCKHÉseo-sistemas-v72`. `sub` "Formaçêo ARCKHÉSEO · curso 6 de 7".
 
-Visêo (Profissional 2030, eventos.ARCKHÉ.pro/prof2030): **construir ficou fácil, confiar nêo**. O profissional vende diagnóstico, plano, acompanhamento medido e ensino — nêo "posiçêo 1" nem "500 artigos". Ponte: Formaçêo Vendas com IA (curso 2, Consultoria).
+Visêo (Profissional 2030, eventos.ARCKHÉ AI/prof2030): **construir ficou fácil, confiar nêo**. O profissional vende diagnóstico, plano, acompanhamento medido e ensino — nêo "posiçêo 1" nem "500 artigos". Ponte: Formaçêo Vendas com IA (curso 2, Consultoria).
 
 Fontes (nêo alteradas): `~/projetos/ARCKHÉseo-metodo` (METODO "máquina com agentes", "Plano B"; CHECKLIST; `tools/auditoria.sh`), `~/projetos/ARCKHÉseo` (`docs/ESTRATEGIA_REFERENCIA_ECOSSISTEMA.md` §4 roadmap e "O que NêO fazer"; `docs/PLANO_EXECUCAO_SEO.md` §7, §8, anexo D; `scripts/gsc_relatorio_semanal.py`; `reports/semana-2026-10-11.md`; `reports/baseline-2026-09-23.md`), `~/projetos/aiv2026/playbook-aeo-geo.md` (F0, F4, "Resumo comercial"), `~/projetos/ARCKHÉseo-sistemas` (auditor, agente-ready e `exemplos/` de 19/10/2026), `~/projetos/prospector-agent/README.md`, área prof2030, pesquisa `wifi/longrun/2026-10-19-formacao-ARCKHÉseo-v72/` (TENDENCIAS §7 e item 13; REVISAO §4.2). Números do ARCKHÉ só da lista "Casos reais" do BRIEF (mais os exemplos reais do ARCKHÉseo-sistemas, autorizados como modelo de relatório).
 
